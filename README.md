@@ -13,7 +13,7 @@ Scan the QR code in the book, tap any card, and hear clear Korean. No app, no lo
 | Consonants | 14 basic consonants (ㄱ–ㅎ) with Korean names, romanization, sound hints |
 | Vowels | 10 basic vowels (ㅏ–ㅣ) with English sound hints |
 | Syllables | 140 syllable blocks (14 consonants × 10 vowels) in 14 tap-able rows, plus an expandable all-rows chart |
-| Words | First Korean words by theme: Animals, Food & Drinks, Family & Body, Colors & Nature, and Numbers 1–10 (Native & Sino-Korean) |
+| Words | First Korean words by theme: Animals, Food & Drinks, Family & Body, Nature & Sky, and Numbers 1–10 (Native & Sino-Korean) |
 
 Every tile plays a real recorded Korean MP3 clip (218 clips in total), with the Web Speech API as a graceful fallback.
 
