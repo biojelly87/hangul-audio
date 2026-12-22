@@ -1,0 +1,7 @@
+_raw/
+_build/
+*.py
+*.tsv
+data.json
+logo_preview_cream.png
+mark_preview_cream.png
