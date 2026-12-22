@@ -701,10 +701,11 @@ button{font:inherit;color:inherit;}
     else if (name === 'words') prefetch($$('#wordArea [data-audio]').map(function (x) { return x.dataset.audio; }));
   }
 
-  function scrollToPanels() {
+  function scrollToPanels(instant) {
     const bar = $('#tabbar'), main = $('#main');
     const y = main.getBoundingClientRect().top + window.scrollY - bar.offsetHeight - 4;
-    try { window.scrollTo({ top: Math.max(0, y), behavior: reduceMotion ? 'auto' : 'smooth' }); }
+    const behavior = (instant || reduceMotion) ? 'auto' : 'smooth';
+    try { window.scrollTo({ top: Math.max(0, y), behavior: behavior }); }
     catch (e) { window.scrollTo(0, Math.max(0, y)); }
   }
 
@@ -789,7 +790,17 @@ button{font:inherit;color:inherit;}
   selectRow(0, { force: true });
   selectTheme(0, { force: true });
   const initial = (location.hash || '').replace('#', '');
-  showTab(TAB_NAMES.indexOf(initial) !== -1 ? initial : 'consonants', {});
+  const hasDeepLink = TAB_NAMES.indexOf(initial) !== -1;
+  showTab(hasDeepLink ? initial : 'consonants', {});
+  if (hasDeepLink) {
+    // A deep link (e.g. #vowels from a book QR code) opens straight at that section.
+    const settle = function () { if (state.tab === initial) scrollToPanels(true); };
+    if (window.requestAnimationFrame) window.requestAnimationFrame(settle); else setTimeout(settle, 30);
+    if (document.fonts && document.fonts.ready && typeof document.fonts.ready.then === 'function') {
+      document.fonts.ready.then(settle).catch(function () {});
+    }
+    window.addEventListener('load', settle, { once: true });
+  }
 })();
 </script>
 </body>
