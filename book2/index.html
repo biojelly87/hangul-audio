@@ -569,6 +569,14 @@ button{font:inherit;color:inherit;}
   }
 
   /* ============ Renderers ============ */
+  function setPlayAllCount(id, n) {
+    const btn = $('#' + id);
+    if (!btn) return;
+    btn.dataset.label = 'Play all ' + n;
+    const label = btn.querySelector('.pa-label');
+    if (label) label.textContent = 'Play all ' + n;
+  }
+
   function pairChipHTML(p, hot) {
     return '<button class="wchip' + (hot ? ' is-hot' : '') + '" type="button" data-audio="' + p.audio + '" data-speak="' + p.kr + '">' +
       '<span class="wchip-kr hangul">' + p.kr + '</span><span class="wchip-rr">' + p.rr + '</span></button>';
@@ -601,7 +609,7 @@ button{font:inherit;color:inherit;}
         '</div>' +
       '</article>';
     }).join('');
-    $('#playAllDouble').dataset.label = 'Play all ' + (DATA.double.length * 5);
+    setPlayAllCount('playAllDouble', DATA.double.length * 5);
   }
 
   function renderVowels() {
@@ -621,7 +629,7 @@ button{font:inherit;color:inherit;}
         '</div>' +
       '</article>';
     }).join('');
-    $('#playAllVowels').dataset.label = 'Play all ' + (DATA.vowels.length + DATA.vowels.reduce(function (n, v) { return n + v.words.length; }, 0));
+    setPlayAllCount('playAllVowels', DATA.vowels.length + DATA.vowels.reduce(function (n, v) { return n + v.words.length; }, 0));
   }
 
   function renderBatchim() {
@@ -646,7 +654,7 @@ button{font:inherit;color:inherit;}
         '<div class="word-grid">' + cards + '</div>' +
       '</div>';
     }).join('');
-    $('#playAllBatchim').dataset.label = 'Play all ' + DATA.batchim.reduce(function (n, g) { return n + g.words.length; }, 0);
+    setPlayAllCount('playAllBatchim', DATA.batchim.reduce(function (n, g) { return n + g.words.length; }, 0));
   }
 
   function renderSentences() {
@@ -663,7 +671,7 @@ button{font:inherit;color:inherit;}
         '<span class="s-play" aria-hidden="true">' + SPEAKER_SVG + '</span>' +
       '</button>';
     }).join('');
-    $('#playAllSentences').dataset.label = 'Play all ' + DATA.sentences.length;
+    setPlayAllCount('playAllSentences', DATA.sentences.length);
   }
 
   /* ============ Tabs ============ */
