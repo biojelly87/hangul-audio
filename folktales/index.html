@@ -266,7 +266,7 @@ footer p{margin:6px 0 0;}
 
   function fmt(sec) {
     if (!isFinite(sec) || sec < 0) sec = 0;
-    sec = Math.floor(sec + 0.0001);
+    sec = Math.round(sec);
     var m = Math.floor(sec / 60), s = sec % 60;
     return m + ':' + (s < 10 ? '0' + s : '' + s);
   }
