@@ -1,0 +1,467 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Korean Folk Tales · 한국 전래동화 Audio | WorkingNotion</title>
+<meta name="description" content="차분하게 읽어 들려주는 한국 전래동화 3편 — 흥부와 놀부, 해와 달이 된 오누이, 토끼와 자라. 재생 버튼 하나로 바로 듣는 무료 오디오. WorkingNotion.">
+<meta name="theme-color" content="#FFFBF2">
+<meta property="og:title" content="Korean Folk Tales · 한국 전래동화 Audio">
+<meta property="og:description" content="흥부와 놀부 · 해와 달이 된 오누이 · 토끼와 자라 — 약 4분씩, 한국 전래동화 3편을 바로 들어 보세요.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://biojelly87.github.io/hangul-audio/folktales/">
+<meta property="og:site_name" content="WorkingNotion">
+<link rel="icon" type="image/png" href="../assets/favicon.png">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Noto+Sans+KR:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --cream:#FFFBF2;
+  --cream-2:#F6EDDD;
+  --navy:#182A46;
+  --navy-soft:#4A5C79;
+  --navy-mute:#7A879D;
+  --coral:#E87662;
+  --coral-dark:#C9523F;
+  --coral-soft:#FCE7E1;
+  --gold:#F2C14E;
+  --gold-dark:#8F6614;
+  --gold-soft:#FBF1D6;
+  --sage:#6C9C89;
+  --sage-dark:#45705F;
+  --sage-soft:#E4EEE9;
+  --line:#EDE1CC;
+  --font-display:'Fredoka','Noto Sans KR',system-ui,sans-serif;
+  --font-body:'Noto Sans KR','Fredoka',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box;}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;}
+body{margin:0;background:var(--cream);color:var(--navy);font-family:var(--font-body);font-size:16px;line-height:1.5;-webkit-font-smoothing:antialiased;overflow-x:hidden;}
+button{font:inherit;color:inherit;}
+.skip-link{position:absolute;left:12px;top:-60px;z-index:200;background:var(--navy);color:#fff;padding:10px 16px;border-radius:12px;text-decoration:none;font-weight:600;transition:top .15s;}
+.skip-link:focus{top:12px;}
+
+/* ---------- Hero ---------- */
+.hero{position:relative;overflow:hidden;padding:30px 22px 26px;text-align:center;
+  background:
+    radial-gradient(760px 380px at 90% -12%, rgba(252,231,225,.95) 0%, rgba(252,231,225,0) 62%),
+    radial-gradient(700px 360px at -8% 4%, rgba(228,238,233,.95) 0%, rgba(228,238,233,0) 60%),
+    radial-gradient(520px 300px at 50% 112%, rgba(251,241,214,.8) 0%, rgba(251,241,214,0) 66%),
+    var(--cream);}
+.hero-logo{width:clamp(76px, 19vw, 96px);height:auto;display:block;margin:0 auto 2px;}
+.hero-pill{display:inline-block;margin:2px 0 0;padding:5px 14px;border:1.5px solid var(--sage);border-radius:999px;background:rgba(255,255,255,.62);color:var(--sage-dark);font-family:var(--font-display);font-weight:500;font-size:11px;letter-spacing:.14em;}
+.hero h1{margin:14px 0 10px;font-weight:800;font-size:clamp(1.95rem, 9vw, 2.75rem);line-height:1.14;letter-spacing:-.02em;color:var(--navy);}
+.hero h1 .accent{color:var(--coral-dark);}
+.hero-sub{margin:0 auto;max-width:430px;font-size:15.5px;line-height:1.64;color:var(--navy-soft);word-break:keep-all;}
+.hero-chips{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:16px;}
+.chip{display:inline-flex;align-items:center;min-height:30px;padding:5px 12px;border-radius:999px;background:rgba(255,255,255,.78);border:1px solid var(--line);font-size:12.5px;font-weight:500;color:var(--navy-soft);white-space:nowrap;}
+
+/* ---------- Story cards ---------- */
+main{max-width:640px;margin:0 auto;padding:10px 18px 8px;display:flex;flex-direction:column;gap:20px;}
+.story{position:relative;background:#fff;border:1.5px solid var(--line);border-radius:26px;padding:22px 20px 18px;box-shadow:0 8px 22px rgba(24,42,70,.05);scroll-margin-top:14px;transition:box-shadow .22s, border-color .22s;}
+.story.accent-coral{--accent:var(--coral);--accent-dark:var(--coral-dark);--accent-soft:var(--coral-soft);--accent-ink:#fff;}
+.story.accent-gold{--accent:var(--gold);--accent-dark:var(--gold-dark);--accent-soft:var(--gold-soft);--accent-ink:var(--navy);}
+.story.accent-sage{--accent:var(--sage);--accent-dark:var(--sage-dark);--accent-soft:var(--sage-soft);--accent-ink:#fff;}
+.story::before{content:"";position:absolute;left:24px;top:-1.5px;width:46px;height:5px;border-radius:0 0 6px 6px;background:var(--accent);}
+.story.is-target{border-color:var(--accent);box-shadow:0 0 0 4px var(--accent-soft), 0 16px 32px rgba(24,42,70,.10);}
+.target-note{position:absolute;top:-13px;right:18px;margin:0;padding:4px 11px;border-radius:999px;background:var(--accent);color:var(--accent-ink);font-family:var(--font-display);font-weight:600;font-size:11px;letter-spacing:.02em;box-shadow:0 4px 10px rgba(24,42,70,.14);opacity:0;transform:translateY(4px);transition:opacity .2s, transform .2s;pointer-events:none;}
+.story.is-target .target-note{opacity:1;transform:none;}
+
+.story-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px;}
+.story-no{display:inline-grid;place-items:center;min-width:46px;height:30px;padding:0 11px;border-radius:999px;background:var(--accent-soft);color:var(--accent-dark);font-family:var(--font-display);font-weight:700;font-size:14px;letter-spacing:.06em;}
+.story-dur{display:inline-flex;align-items:center;padding:4px 11px;border-radius:999px;background:var(--cream);border:1px solid var(--line);font-family:var(--font-display);font-weight:600;font-size:13px;color:var(--navy-mute);font-variant-numeric:tabular-nums;}
+.story-en{margin:0;font-family:var(--font-display);font-weight:600;font-size:clamp(1.35rem, 5.6vw, 1.62rem);line-height:1.16;letter-spacing:-.01em;color:var(--navy);}
+.story-ko{margin:4px 0 0;font-weight:700;font-size:16.5px;letter-spacing:.01em;color:var(--accent-dark);}
+.story-line{margin:10px 0 0;font-size:14.8px;line-height:1.64;color:var(--navy-soft);word-break:keep-all;}
+.story-moral{margin:8px 0 0;font-size:13.8px;line-height:1.55;color:var(--navy-soft);word-break:keep-all;}
+.moral-label{display:inline-block;margin-right:6px;padding:1px 8px;border-radius:999px;background:var(--accent-soft);color:var(--accent-dark);font-weight:700;font-size:12px;}
+
+/* Player */
+.player{display:flex;align-items:center;gap:14px;margin-top:16px;}
+.play{flex:none;width:66px;height:66px;border-radius:50%;border:none;background:var(--accent);color:var(--accent-ink);display:grid;place-items:center;cursor:pointer;box-shadow:0 8px 18px rgba(24,42,70,.16);transition:transform .12s, box-shadow .15s; -webkit-tap-highlight-color:transparent;touch-action:manipulation;}
+.play:active{transform:scale(.96);}
+.play:focus-visible{outline:3px solid var(--navy);outline-offset:3px;}
+.play svg{width:26px;height:26px;display:block;fill:currentColor;}
+.play .ic-pause,.play .ic-replay{display:none;}
+.story.playing .play .ic-play{display:none;}
+.story.playing .play .ic-pause{display:block;}
+.story.ended .play .ic-play{display:none;}
+.story.ended .play .ic-replay{display:block;}
+.story.playing .play{box-shadow:0 0 0 6px var(--accent-soft), 0 8px 18px rgba(24,42,70,.16);}
+.track{flex:1;min-width:0;}
+.seek{-webkit-appearance:none;appearance:none;display:block;width:100%;height:30px;margin:0;background:transparent;cursor:pointer;touch-action:pan-y;}
+.seek::-webkit-slider-runnable-track{height:8px;border-radius:999px;background:linear-gradient(to right, var(--accent) 0%, var(--accent) var(--p,0%), var(--line) var(--p,0%), var(--line) 100%);}
+.seek::-webkit-slider-thumb{-webkit-appearance:none;appearance:none;width:20px;height:20px;margin-top:-6px;border-radius:50%;background:#fff;border:3px solid var(--accent);box-shadow:0 2px 6px rgba(24,42,70,.2);}
+.seek::-moz-range-track{height:8px;border-radius:999px;background:var(--line);}
+.seek::-moz-range-progress{height:8px;border-radius:999px;background:var(--accent);}
+.seek::-moz-range-thumb{width:14px;height:14px;border-radius:50%;background:#fff;border:3px solid var(--accent);box-shadow:0 2px 6px rgba(24,42,70,.2);}
+.seek:focus-visible{outline:3px solid var(--navy);outline-offset:2px;border-radius:8px;}
+.seek:disabled{cursor:default;opacity:.55;}
+.times{display:flex;justify-content:space-between;margin-top:-2px;font-family:var(--font-display);font-size:12.5px;font-weight:500;color:var(--navy-mute);font-variant-numeric:tabular-nums;}
+.t-cur{color:var(--accent-dark);font-weight:600;}
+
+/* Speed */
+.speed-row{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:12px;padding-top:12px;border-top:1px dashed var(--line);}
+.speed-label{flex:none;font-size:12.5px;font-weight:600;color:var(--navy-mute);letter-spacing:.02em;}
+.speed{display:inline-flex;gap:2px;padding:4px;border-radius:999px;background:var(--cream);border:1px solid var(--line);}
+.speed button{border:none;border-radius:999px;background:transparent;min-height:36px;padding:7px 14px;font-family:var(--font-display);font-weight:600;font-size:13.5px;color:var(--navy-soft);cursor:pointer;transition:background .15s, color .15s; -webkit-tap-highlight-color:transparent;touch-action:manipulation;}
+.speed button.on{background:var(--accent-soft);color:var(--accent-dark);box-shadow:inset 0 0 0 1.5px var(--accent);}
+.speed button:focus-visible{outline:2px solid var(--navy);outline-offset:2px;}
+
+/* ---------- Footer ---------- */
+footer{max-width:640px;margin:26px auto 0;padding:0 22px 46px;text-align:center;color:var(--navy-mute);font-size:12.5px;line-height:1.65;}
+.footer-logo{width:62px;height:auto;display:block;margin:0 auto 6px;opacity:.92;}
+.footer-brand{display:block;font-family:var(--font-display);font-weight:600;font-size:13.5px;color:var(--navy-soft);letter-spacing:.01em;}
+footer p{margin:6px 0 0;}
+
+@media (min-width:720px){
+  .hero{padding:40px 32px 32px;}
+  main{padding:14px 24px 8px;gap:22px;}
+  .story{padding:26px 26px 20px;}
+  .play{width:72px;height:72px;}
+  .play svg{width:28px;height:28px;}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto;}
+  *,*::before,*::after{transition:none !important;}
+}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#stories">이야기 목록으로 건너뛰기</a>
+
+<header class="hero">
+  <img class="hero-logo" src="../assets/workingnotion-logo.png" alt="WorkingNotion" width="96" height="79">
+  <p class="hero-pill">WORKINGNOTION · AUDIO</p>
+  <h1>한국 전래동화 <span class="accent">세 편</span></h1>
+  <p class="hero-sub">잠자리 앞에서, 차 안에서. 차분하게 읽어 들려주는 한국 전래동화 세 편을 편안하게 들어 보세요.</p>
+  <div class="hero-chips" aria-label="듣기 안내">
+    <span class="chip">3편 · 약 12분</span>
+    <span class="chip">속도 0.8× · 1× · 1.2×</span>
+    <span class="chip">무료 · 로그인 없음</span>
+  </div>
+</header>
+
+<main id="stories">
+
+  <article class="story accent-coral" id="story1" data-story="story1" data-duration="254.0" aria-labelledby="story1-title">
+    <p class="target-note">지금 열린 이야기</p>
+    <audio preload="metadata" src="audio/story1_heungbu_nolbu.mp3"></audio>
+    <div class="story-head">
+      <span class="story-no" aria-hidden="true">01</span>
+      <span class="story-dur" title="재생 시간">4:14</span>
+    </div>
+    <h2 class="story-en" id="story1-title">Heungbu and Nolbu</h2>
+    <p class="story-ko">흥부와 놀부</p>
+    <p class="story-line">욕심 많은 형 놀부와 마음 착한 동생 흥부. 다친 제비를 살려 준 흥부에게 복이 찾아와요.</p>
+    <p class="story-moral"><span class="moral-label">교훈</span>착한 마음과 나눔은 결국 복이 된답니다.</p>
+    <div class="player">
+      <button class="play" type="button" aria-label="흥부와 놀부 재생" aria-pressed="false">
+        <svg class="ic-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.4v13.2a1 1 0 0 0 1.52.85l10.2-6.6a1 1 0 0 0 0-1.7L9.52 4.55A1 1 0 0 0 8 5.4z"/></svg>
+        <svg class="ic-pause" viewBox="0 0 24 24" aria-hidden="true"><rect x="6.5" y="4.5" width="4" height="15" rx="1.3"/><rect x="13.5" y="4.5" width="4" height="15" rx="1.3"/></svg>
+        <svg class="ic-replay" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5V2L7 6.5 12 11V8a5.5 5.5 0 1 1-5.4 6.6l-1.9-.5A7.5 7.5 0 1 0 12 5z"/></svg>
+      </button>
+      <div class="track">
+        <input class="seek" type="range" min="0" max="100" step="0.1" value="0" aria-label="흥부와 놀부 재생 위치" disabled>
+        <div class="times"><span class="t-cur">0:00</span><span class="t-tot">4:14</span></div>
+      </div>
+    </div>
+    <div class="speed-row">
+      <span class="speed-label">재생 속도</span>
+      <div class="speed" role="group" aria-label="흥부와 놀부 재생 속도">
+        <button type="button" data-rate="0.8" aria-pressed="false">0.8×</button>
+        <button type="button" data-rate="1" class="on" aria-pressed="true">1×</button>
+        <button type="button" data-rate="1.2" aria-pressed="false">1.2×</button>
+      </div>
+    </div>
+  </article>
+
+  <article class="story accent-gold" id="story2" data-story="story2" data-duration="230.6" aria-labelledby="story2-title">
+    <p class="target-note">지금 열린 이야기</p>
+    <audio preload="metadata" src="audio/story2_sun_moon.mp3"></audio>
+    <div class="story-head">
+      <span class="story-no" aria-hidden="true">02</span>
+      <span class="story-dur" title="재생 시간">3:51</span>
+    </div>
+    <h2 class="story-en" id="story2-title">The Sun and the Moon</h2>
+    <p class="story-ko">해와 달이 된 오누이</p>
+    <p class="story-line">호랑이에게 엄마를 잃은 오누이가 지혜를 모아 위기를 넘기고, 하늘로 올라 해와 달이 되어요.</p>
+    <p class="story-moral"><span class="moral-label">교훈</span>지혜와 용기, 그리고 가족의 사랑.</p>
+    <div class="player">
+      <button class="play" type="button" aria-label="해와 달이 된 오누이 재생" aria-pressed="false">
+        <svg class="ic-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.4v13.2a1 1 0 0 0 1.52.85l10.2-6.6a1 1 0 0 0 0-1.7L9.52 4.55A1 1 0 0 0 8 5.4z"/></svg>
+        <svg class="ic-pause" viewBox="0 0 24 24" aria-hidden="true"><rect x="6.5" y="4.5" width="4" height="15" rx="1.3"/><rect x="13.5" y="4.5" width="4" height="15" rx="1.3"/></svg>
+        <svg class="ic-replay" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5V2L7 6.5 12 11V8a5.5 5.5 0 1 1-5.4 6.6l-1.9-.5A7.5 7.5 0 1 0 12 5z"/></svg>
+      </button>
+      <div class="track">
+        <input class="seek" type="range" min="0" max="100" step="0.1" value="0" aria-label="해와 달이 된 오누이 재생 위치" disabled>
+        <div class="times"><span class="t-cur">0:00</span><span class="t-tot">3:51</span></div>
+      </div>
+    </div>
+    <div class="speed-row">
+      <span class="speed-label">재생 속도</span>
+      <div class="speed" role="group" aria-label="해와 달이 된 오누이 재생 속도">
+        <button type="button" data-rate="0.8" aria-pressed="false">0.8×</button>
+        <button type="button" data-rate="1" class="on" aria-pressed="true">1×</button>
+        <button type="button" data-rate="1.2" aria-pressed="false">1.2×</button>
+      </div>
+    </div>
+  </article>
+
+  <article class="story accent-sage" id="story3" data-story="story3" data-duration="229.85" aria-labelledby="story3-title">
+    <p class="target-note">지금 열린 이야기</p>
+    <audio preload="metadata" src="audio/story3_rabbit_turtle.mp3"></audio>
+    <div class="story-head">
+      <span class="story-no" aria-hidden="true">03</span>
+      <span class="story-dur" title="재생 시간">3:50</span>
+    </div>
+    <h2 class="story-en" id="story3-title">The Rabbit and the Turtle</h2>
+    <p class="story-ko">토끼와 자라</p>
+    <p class="story-line">용왕의 병을 고치려는 자라가 토끼를 바다로 꾀어내지만, 토끼는 재치로 위기를 모면해요.</p>
+    <p class="story-moral"><span class="moral-label">교훈</span>꾀에 지지 않는 지혜와 용기.</p>
+    <div class="player">
+      <button class="play" type="button" aria-label="토끼와 자라 재생" aria-pressed="false">
+        <svg class="ic-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.4v13.2a1 1 0 0 0 1.52.85l10.2-6.6a1 1 0 0 0 0-1.7L9.52 4.55A1 1 0 0 0 8 5.4z"/></svg>
+        <svg class="ic-pause" viewBox="0 0 24 24" aria-hidden="true"><rect x="6.5" y="4.5" width="4" height="15" rx="1.3"/><rect x="13.5" y="4.5" width="4" height="15" rx="1.3"/></svg>
+        <svg class="ic-replay" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5V2L7 6.5 12 11V8a5.5 5.5 0 1 1-5.4 6.6l-1.9-.5A7.5 7.5 0 1 0 12 5z"/></svg>
+      </button>
+      <div class="track">
+        <input class="seek" type="range" min="0" max="100" step="0.1" value="0" aria-label="토끼와 자라 재생 위치" disabled>
+        <div class="times"><span class="t-cur">0:00</span><span class="t-tot">3:50</span></div>
+      </div>
+    </div>
+    <div class="speed-row">
+      <span class="speed-label">재생 속도</span>
+      <div class="speed" role="group" aria-label="토끼와 자라 재생 속도">
+        <button type="button" data-rate="0.8" aria-pressed="false">0.8×</button>
+        <button type="button" data-rate="1" class="on" aria-pressed="true">1×</button>
+        <button type="button" data-rate="1.2" aria-pressed="false">1.2×</button>
+      </div>
+    </div>
+  </article>
+
+</main>
+
+<footer>
+  <img class="footer-logo" src="../assets/workingnotion-logo.png" alt="WorkingNotion" width="62" height="51">
+  <span class="footer-brand">WorkingNotion · Korean Folk Tales Audio</span>
+  <p>한국 전래동화 3편을 담은 무료 오디오입니다. 광고 없이, 로그인 없이 언제든 들어 보세요.</p>
+</footer>
+
+<script>
+(function () {
+  'use strict';
+
+  var RATES = [0.8, 1, 1.2];
+  var STORY_RE = /^story[123]$/;
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.story'));
+  var state = { rate: 1 };
+
+  try {
+    var saved = parseFloat(window.localStorage.getItem('wn_folktales_rate'));
+    if (RATES.indexOf(saved) !== -1) state.rate = saved;
+  } catch (e) {}
+
+  function fmt(sec) {
+    if (!isFinite(sec) || sec < 0) sec = 0;
+    sec = Math.floor(sec + 0.0001);
+    var m = Math.floor(sec / 60), s = sec % 60;
+    return m + ':' + (s < 10 ? '0' + s : '' + s);
+  }
+
+  function validId(hash) {
+    var id = String(hash || '').replace('#', '').toLowerCase();
+    return STORY_RE.test(id) ? id : '';
+  }
+
+  var players = cards.map(function (card) {
+    var audio = card.querySelector('audio');
+    var koEl = card.querySelector('.story-ko');
+    var p = {
+      card: card,
+      id: card.id,
+      ko: koEl ? koEl.textContent.trim() : card.id,
+      audio: audio,
+      play: card.querySelector('.play'),
+      seek: card.querySelector('.seek'),
+      cur: card.querySelector('.t-cur'),
+      tot: card.querySelector('.t-tot'),
+      dur: parseFloat(card.getAttribute('data-duration')) || 0,
+      seeking: false
+    };
+
+    function getDuration() {
+      var d = p.audio.duration;
+      return (isFinite(d) && d > 0) ? d : p.dur;
+    }
+
+    function syncButton() {
+      var playing = !p.audio.paused && !p.audio.ended;
+      var ended = p.audio.ended;
+      var label = p.ko + (playing ? ' 일시정지' : (ended ? ' 다시 듣기' : ' 재생'));
+      p.play.setAttribute('aria-label', label);
+      p.play.setAttribute('aria-pressed', playing ? 'true' : 'false');
+    }
+
+    function paint() {
+      var d = getDuration();
+      var t = p.audio.currentTime || 0;
+      if (p.audio.ended) t = d;
+      var pct = d > 0 ? (t / d) * 100 : 0;
+      if (p.seeking) pct = parseFloat(p.seek.value) || 0;
+      pct = Math.min(100, Math.max(0, pct));
+      if (!p.seeking) p.seek.value = pct;
+      p.seek.style.setProperty('--p', pct.toFixed(2) + '%');
+      p.cur.textContent = fmt(p.seeking && d > 0 ? (pct / 100) * d : t);
+    }
+
+    function applyRateToAudio() {
+      p.audio.playbackRate = state.rate;
+      p.audio.defaultPlaybackRate = state.rate;
+    }
+
+    p.getDuration = getDuration;
+    p.paint = paint;
+    p.syncButton = syncButton;
+    p.applyRateToAudio = applyRateToAudio;
+    return p;
+  });
+
+  function applyRate() {
+    players.forEach(function (p) {
+      p.applyRateToAudio();
+      var buttons = p.card.querySelectorAll('.speed button');
+      Array.prototype.forEach.call(buttons, function (b) {
+        var on = parseFloat(b.getAttribute('data-rate')) === state.rate;
+        b.classList.toggle('on', on);
+        b.setAttribute('aria-pressed', on ? 'true' : 'false');
+      });
+    });
+    try { window.localStorage.setItem('wn_folktales_rate', String(state.rate)); } catch (e) {}
+  }
+
+  function setHash(id) {
+    if (location.hash === '#' + id) return;
+    try { window.history.replaceState(null, '', '#' + id); } catch (e) {}
+  }
+
+  function markTarget(id) {
+    cards.forEach(function (c) { c.classList.toggle('is-target', c.id === id); });
+  }
+
+  function goToStory(id, smooth) {
+    markTarget(id);
+    var el = document.getElementById(id);
+    if (!el) return;
+    try { el.scrollIntoView({ behavior: smooth ? 'smooth' : 'auto', block: 'start' }); }
+    catch (e) { el.scrollIntoView(); }
+  }
+
+  players.forEach(function (p) {
+    var a = p.audio;
+
+    p.play.addEventListener('click', function () {
+      if (a.paused) {
+        players.forEach(function (o) { if (o !== p && !o.audio.paused) o.audio.pause(); });
+        if (a.ended) {
+          p.card.classList.remove('ended');
+          try { a.currentTime = 0; } catch (e) {}
+        }
+        var pr = a.play();
+        if (pr && typeof pr.catch === 'function') {
+          pr.catch(function () { p.syncButton(); p.paint(); });
+        }
+      } else {
+        a.pause();
+      }
+    });
+
+    a.addEventListener('loadedmetadata', function () {
+      p.tot.textContent = fmt(p.getDuration());
+      p.seek.disabled = false;
+      p.applyRateToAudio();
+      p.paint();
+    });
+    a.addEventListener('durationchange', function () {
+      p.tot.textContent = fmt(p.getDuration());
+    });
+
+    a.addEventListener('play', function () {
+      p.card.classList.remove('ended');
+      p.card.classList.add('playing');
+      p.syncButton();
+      setHash(p.id);
+    });
+    a.addEventListener('pause', function () {
+      p.card.classList.remove('playing');
+      p.syncButton();
+    });
+    a.addEventListener('ended', function () {
+      p.card.classList.remove('playing');
+      p.card.classList.add('ended');
+      p.syncButton();
+      p.paint();
+    });
+    a.addEventListener('timeupdate', p.paint);
+    a.addEventListener('seeked', p.paint);
+
+    p.seek.addEventListener('input', function () {
+      var d = p.getDuration();
+      if (!(d > 0)) return;
+      p.seeking = true;
+      var pct = parseFloat(p.seek.value) || 0;
+      try { a.currentTime = (pct / 100) * d; } catch (e) {}
+      if (p.card.classList.contains('ended')) {
+        p.card.classList.remove('ended');
+        p.syncButton();
+      }
+      p.paint();
+    });
+    p.seek.addEventListener('change', function () {
+      p.seeking = false;
+      p.paint();
+    });
+
+    var speedButtons = p.card.querySelectorAll('.speed button');
+    Array.prototype.forEach.call(speedButtons, function (b) {
+      b.addEventListener('click', function () {
+        var r = parseFloat(b.getAttribute('data-rate'));
+        if (RATES.indexOf(r) === -1) return;
+        state.rate = r;
+        applyRate();
+        p.paint();
+      });
+    });
+  });
+
+  applyRate();
+  players.forEach(function (p) { p.paint(); });
+
+  /* Deep links: #story1 / #story2 / #story3 */
+  window.addEventListener('hashchange', function () {
+    var id = validId(location.hash);
+    if (id) goToStory(id, true);
+  });
+
+  var initialId = validId(location.hash);
+  if (initialId) {
+    markTarget(initialId);
+    var settle = function () {
+      if (validId(location.hash) !== initialId) return;
+      var el = document.getElementById(initialId);
+      if (el) {
+        try { el.scrollIntoView({ behavior: 'auto', block: 'start' }); } catch (e) { el.scrollIntoView(); }
+      }
+    };
+    if (window.requestAnimationFrame) window.requestAnimationFrame(settle); else setTimeout(settle, 30);
+    if (document.fonts && document.fonts.ready && typeof document.fonts.ready.then === 'function') {
+      document.fonts.ready.then(settle).catch(function () {});
+    }
+    window.addEventListener('load', settle, { once: true });
+  }
+})();
+</script>
+</body>
+</html>
